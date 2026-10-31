@@ -1,0 +1,4 @@
+.env
+inbox/
+runs/
+.playwright-mcp/

@@ -1,0 +1,42 @@
+﻿date,project,task,tag,description,duration_min,billable,source,confidence,flags,start,raw_min,key
+2026-10-01,OMP Yardi Data Conversion,,Meetings,Weekly call,60,yes,outlook,high,,11:00,60.0,Overton Moore Properties 100132244 Project 192059 - Implementation Recurring Meeting
+2026-10-05,Team Meetings,,Meetings,Weekly team meeting,30,no,outlook,medium,,11:00,30.0,Weekly Team Meeting
+2026-10-05,Lotus Full Service,,Meetings,IM review,30,no,outlook,high,,14:00,30.0,IM Regroup
+2026-10-06,Peterson Advisors Corp - IM - Custom Report,,Custom Report,IM custom report,60,yes,roundpie,medium,,18:19,45.2,Peterson [Others]
+2026-10-07,Lotus Full Service,AMR,Custom Report,Executive summary (AMR style),210,no,roundpie,medium,,16:42,200.0,Exec Summ - AMR style [Lotus]
+2026-10-08,Lotus Full Service,AMR,Custom Report,Executive summary (AMR style),120,no,roundpie,medium,OVERLAP 48min with Weekly call (OMP Yardi Data Conve);SAME_PROJECT_DAY,10:50,100.0,Exec Summ - AMR style [Lotus]
+2026-10-08,OMP Yardi Data Conversion,,Meetings,Weekly call,60,yes,outlook,high,OVERLAP 48min with Executive summary (AMR st (Lotus Full Service),11:00,60.0,Overton Moore Properties 100132244 Project 192059 - Implementation Recurring Meeting
+2026-10-08,Lotus Full Service,,Meetings,IM review,30,no,outlook,high,SAME_PROJECT_DAY,14:00,30.0,IM Regroup
+2026-10-08,Lotus Full Service,,Meetings,Reporting meeting,30,no,outlook,high,SAME_PROJECT_DAY,14:00,30.0,Lotus Reporting Meeting
+2026-10-09,Georgetown - Full service,,Custom Report,Update reforecast custom report,60,yes,roundpie,high,,16:00,58.2,GT - reforecast [Automation]
+2026-10-13,Georgetown - Full service,,Custom Report,Budget report,120,yes,roundpie,high,,11:58,100.0,GT - Budget report [Automation]
+2026-10-13,Lotus Full Service,,Meetings,IM review,30,no,outlook,high,,14:00,30.0,IM Regroup
+2026-10-14,Data Workstream,,Meetings,Project Symphony data mapping touchpoint,30,yes,outlook,high,,08:30,30.0,Oxford Project Symphony Data Mapping Touchpoint
+2026-10-14,OMP Yardi Data Conversion,,Configuration,TB data conversion and import,180,yes,roundpie,high,,10:40,175.0,OMP - Export [OMP]
+2026-10-14,Georgetown - Full service,,Custom Report,Budget report,120,yes,roundpie,high,,15:01,100.0,GT - Budget report [Automation]
+2026-10-15,OMP Yardi Data Conversion,,Meetings,Weekly call,60,yes,outlook,high,SAME_PROJECT_DAY,11:00,60.0,Overton Moore Properties 100132244 Project 192059 - Implementation Recurring Meeting
+2026-10-15,Lotus Full Service,,Meetings,IM review,30,no,outlook,high,,14:00,30.0,IM Regroup
+2026-10-15,Lotus Full Service,,Meetings,Reporting meeting,30,no,outlook,high,,14:00,30.0,Lotus Reporting Meeting
+2026-10-15,OMP Yardi Data Conversion,,Configuration,TB data conversion and import,150,yes,roundpie,high,SAME_PROJECT_DAY,14:54,140.0,OMP - Export [OMP]
+2026-10-15,Georgetown - Full service,,Custom Report,Budget report,60,yes,roundpie,high,,18:05,60.0,GT - Budget report [Automation]
+2026-10-16,Venterra PH1 and PH2 Yardi Investment Suite Implementation,4. Data Conversion,Meetings,Data conversion planning,30,yes,outlook,medium,,09:30,30.0,Venterra - Data Conversion Planning
+2026-10-16,Lotus Full Service,,Meetings,IM review,30,no,outlook,high,,14:00,30.0,IM Regroup
+2026-10-19,Team Meetings,,Meetings,Weekly team meeting,30,no,outlook,medium,,11:00,30.0,Weekly Team Meeting
+2026-10-19,OMP Yardi Data Conversion,,Configuration,Data conversion,210,yes,roundpie,high,,13:17,198.0,OMP - Data conversion [OMP]
+2026-10-20,Lotus Full Service,,Meetings,IM review,30,no,outlook,high,OVERLAP 11min with Data conversion (OMP Yardi Data Conve),14:00,30.0,IM Regroup
+2026-10-20,OMP Yardi Data Conversion,,Configuration,Data conversion,120,yes,roundpie,high,OVERLAP 11min with IM review (Lotus Full Service),14:18,106.2,OMP - Data conversion [OMP]
+2026-10-21,Lotus Full Service,,Meetings,IM KPI not showing for Avraham Holdings,30,no,outlook,high,,09:00,30.0,Lotus - IM KPI not showing for Avraham Holdings Inc.
+2026-10-21,Lotus Full Service,,Meetings,Reporting meeting,30,no,outlook,high,,13:00,30.0,Lotus - Reporting
+2026-10-22,OMP Yardi Data Conversion,,Meetings,Weekly call,60,yes,outlook,high,,11:00,60.0,Overton Moore Properties 100132244 Project 192059 - Implementation Recurring Meeting
+2026-10-22,Lotus Full Service,,Meetings,Reporting meeting,30,no,outlook,high,,14:00,30.0,Lotus Reporting Meeting
+2026-10-23,Venterra PH1 and PH2 Yardi Investment Suite Implementation,4. Data Conversion,Meetings,Data conversion planning,30,yes,outlook,medium,,10:00,30.0,Venterra - Data Conversion Planning
+2026-10-26,OMP Yardi Data Conversion,,Meetings,Go-live daily stand-up,30,yes,outlook,low,SAME_PROJECT_DAY,09:15,15.0,Count Down to Go Live | Yardi Daily Stand-up
+2026-10-26,Team Meetings,,Meetings,Weekly team meeting,30,no,outlook,medium,,11:00,30.0,Weekly Team Meeting
+2026-10-26,OMP Yardi Data Conversion,,Configuration,Data conversion,60,yes,roundpie,high,SAME_PROJECT_DAY,14:15,55.7,OMP - Data conversion [OMP]
+2026-10-26,Georgetown - Full service,,Custom Report,Budget package,60,yes,roundpie,high,,15:23,58.6,GT - Budget package [Automation]
+2026-10-27,OMP Yardi Data Conversion,,Configuration,Data conversion,180,yes,roundpie,high,,15:29,175.0,OMP - Data conversion [OMP]
+2026-10-28,OMP Yardi Data Conversion,,Configuration,Data conversion,300,yes,roundpie,high,SAME_PROJECT_DAY,02:49,288.4,OMP - Data conversion [OMP]
+2026-10-28,OMP Yardi Data Conversion,,Meetings,AP & AR conversion questions,30,yes,outlook,high,SAME_PROJECT_DAY,12:00,30.0,OMP | AP & AR Conversion Questions
+2026-10-29,OMP Yardi Data Conversion,,Meetings,Go-live daily stand-up,60,yes,outlook,low,SAME_PROJECT_DAY,09:00,60.0,Count Down to Go Live | Yardi Daily Stand-up
+2026-10-29,OMP Yardi Data Conversion,,Meetings,Weekly call,60,yes,outlook,high,SAME_PROJECT_DAY,11:00,60.0,Overton Moore Properties 100132244 Project 192059 - Implementation Recurring Meeting
+2026-10-29,OMP Yardi Data Conversion,,Configuration,Data conversion,60,yes,roundpie,high,SAME_PROJECT_DAY,16:21,50.0,OMP - Data conversion [OMP]

@@ -1,0 +1,80 @@
+{
+ "_doc": "HINTS, not rules. Outlook meeting subject -> Clockify project, as decided in past runs. The agent re-judges every run against clockify-catalog.json and recent Clockify entries; it may override these and should append what it learns. Regex, case-insensitive, first match wins; blank project = agent must decide and flag. 'ignore': true = never log this meeting. 'tag' = Clockify tag (mandatory; meetings default to 'Meetings').",
+ "rules": [
+  {
+   "match": "Overton Moore|\\bOMP\\b",
+   "project": "OMP Yardi Data Conversion",
+   "task": "",
+   "confidence": "high",
+   "note": "Sep entries logged the Thursday call as 'Weekly call'",
+   "tag": "Meetings",
+   "description": "Weekly call"
+  },
+  {
+   "match": "Lotus",
+   "project": "Lotus Full Service",
+   "task": "",
+   "confidence": "high",
+   "tag": "Meetings"
+  },
+  {
+   "match": "Venterra",
+   "project": "Venterra PH1 and PH2 Yardi Investment Suite Implementation",
+   "task": "4. Data Conversion",
+   "confidence": "medium",
+   "tag": "Meetings",
+   "description": "Data conversion planning"
+  },
+  {
+   "match": "Yardi Daily Stand-up|Go Live",
+   "project": "OMP Yardi Data Conversion",
+   "task": "",
+   "confidence": "low",
+   "note": "agent guess Oct 2026: OMP go-live countdown; unconfirmed",
+   "tag": "Meetings",
+   "description": "Go-live daily stand-up"
+  },
+  {
+   "match": "Weekly Team Meeting",
+   "project": "Team Meetings",
+   "task": "",
+   "confidence": "medium",
+   "tag": "Meetings",
+   "description": "Weekly team meeting"
+  },
+  {
+   "match": "IM Regroup",
+   "project": "Lotus Full Service",
+   "task": "",
+   "confidence": "high",
+   "note": "user Oct 2026: IM Regroup is Lotus",
+   "tag": "Meetings",
+   "description": "IM review"
+  },
+  {
+   "match": "Internal - ME package automation",
+   "project": "",
+   "task": "",
+   "confidence": "high",
+   "note": "user Oct 2026: ignore this meeting, never log it",
+   "ignore": true,
+   "tag": ""
+  },
+  {
+   "match": "Oxford|Project Symphony",
+   "project": "Data Workstream",
+   "task": "",
+   "confidence": "high",
+   "note": "user Oct 2026: Oxford Project Symphony = KPMG / Data Workstream (tasks SME, Data Analyst exist; none chosen)",
+   "tag": "Meetings",
+   "description": "Project Symphony data mapping touchpoint"
+  }
+ ],
+ "subject_descriptions": {
+  "_doc": "Exact subject -> description, checked before rule-level 'description'. Rule-level 'description' applies to every subject the rule matches.",
+  "Lotus Reporting Meeting": "Reporting meeting",
+  "Lotus - Reporting": "Reporting meeting",
+  "Lotus - IM KPI not showing for Avraham Holdings Inc.": "IM KPI not showing for Avraham Holdings",
+  "OMP | AP & AR Conversion Questions": "AP & AR conversion questions"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "_doc": "HINTS, not rules; agent re-judges each run and appends what it learns. RoundPie task -> Clockify. Tested in order on the task title; first match wins. 'list' matches the Todoist list name as fallback. project/task must be exact Clockify names from clockify-catalog.json. 'tag' = Clockify tag (mandatory on every entry; workspace forces tags).",
+ "rules": [
+  {
+   "match": "^GT - ",
+   "project": "Georgetown - Full service",
+   "task": "",
+   "confidence": "high",
+   "tag": "Custom Report"
+  },
+  {
+   "match": "^OMP - ",
+   "project": "OMP Yardi Data Conversion",
+   "task": "",
+   "confidence": "high",
+   "tag": "Configuration"
+  },
+  {
+   "match": "^Exec Summ",
+   "project": "Lotus Full Service",
+   "task": "AMR",
+   "confidence": "medium",
+   "note": "AMR-style exec summary; Lotus Full Service is non-billable by default",
+   "tag": "Custom Report"
+  },
+  {
+   "match": "^Peterson",
+   "project": "Peterson Advisors Corp - IM - Custom Report",
+   "task": "",
+   "confidence": "medium",
+   "tag": "Custom Report"
+  },
+  {
+   "list": "Lotus",
+   "project": "Lotus Full Service",
+   "task": "",
+   "confidence": "low",
+   "tag": "Custom Report"
+  },
+  {
+   "list": "OMP",
+   "project": "OMP Yardi Data Conversion",
+   "task": "",
+   "confidence": "low",
+   "tag": "Configuration"
+  },
+  {
+   "list": "Automation",
+   "project": "Georgetown - Full service",
+   "task": "",
+   "confidence": "low",
+   "tag": "Custom Report"
+  }
+ ],
+ "description_strip": "^(GT|OMP) - ",
+ "descriptions": {
+  "_doc": "RoundPie task title -> Clockify description. Agent adds entries; unmatched titles fall back to the title with description_strip applied.",
+  "GT - reforecast": "Update reforecast custom report",
+  "GT - Budget report": "Budget report",
+  "GT - Budget package": "Budget package",
+  "OMP - Export": "TB data conversion and import",
+  "OMP - Data conversion": "Data conversion",
+  "Exec Summ - AMR style": "Executive summary (AMR style)",
+  "Peterson": "IM custom report"
+ }
+}

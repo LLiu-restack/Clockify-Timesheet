@@ -1,0 +1,599 @@
+{
+ "workspace": "6390da3219e7630fd5eda550",
+ "user": "63cf1416c648a83111d12b40",
+ "timezone": "America/Vancouver",
+ "projects": [
+  {
+   "id": "64e772b9ebeee150228ca23f",
+   "name": "Custom Reports",
+   "client": "Beedie (Kebet Holdings Ltd)",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "67c79a4a6bde8e6520be306f",
+   "name": "Devmont Support",
+   "client": "Devmont",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "6a060f79b89e127bf04aa65d",
+   "name": "Yardi Implementation",
+   "client": "Enright Management Ltd",
+   "billable": true,
+   "tasks": [
+    {
+     "id": "6a97737cbd3741854a62b9ef",
+     "name": "Custom Report",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "64ff922f1f68886528b6113f",
+   "name": "Forum Support - Corporate (Forum Investment and Development Corporation)",
+   "client": "Forum Asset Management",
+   "billable": true,
+   "tasks": [
+    {
+     "id": "66e8f51ab9b3731ccdb5329f",
+     "name": "Support Lead",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "66e8f4c319a36b1934cb7958",
+     "name": "Engagement Lead",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "6390da8b19e7630fd5edaac8",
+   "name": "Forum Support - Real Estate (Forum Real Estate Income and Impact LP)",
+   "client": "Forum Asset Management",
+   "billable": true,
+   "tasks": [
+    {
+     "id": "66e8f652e7d56d567f3e035e",
+     "name": "Support Analyst",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "66e8f614e7d56d567f3e00b8",
+     "name": "Support Lead",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "695bfd03a39f5b76b7c6f4fc",
+   "name": "Georgetown - Full service",
+   "client": "Georgetown",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "6744b39eec99f3642375c549",
+   "name": "Administration",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "66e3115819a36b19346e6708",
+   "name": "Conferences",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "6393b5049b39be4a8ae7b39d",
+   "name": "Corporate",
+   "client": "Internal",
+   "billable": false,
+   "tasks": [
+    {
+     "id": "66c544dce355191cb463dfd3",
+     "name": "ABS Custom Report",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "669eac34f23c475d3eed92b3",
+     "name": "Catchup with Pritesh",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "63cf1453b7e08f61371528f3",
+   "name": "End User Training tools",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "65f9e733544d91729b21d097",
+   "name": "Job Cost Configuration",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "6487a6632a833a0036f1ed30",
+   "name": "Personal Time",
+   "client": "Internal",
+   "billable": false,
+   "tasks": [
+    {
+     "id": "663b9eef2021485a00127b2a",
+     "name": "Day off",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "63a1e75a9bed3c2751753b01",
+   "name": "Phone Calls",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "67000f6ae3166428420f6cb3",
+   "name": "Research",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "63c1cfcdf9d01727b2f880ac",
+   "name": "Sick",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "66e433ae5ea7af2d8f740c02",
+   "name": "Statutory Holidays",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "654c0603b51a014638492139",
+   "name": "System Development",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "67000f53cdc43032a12bea61",
+   "name": "Team Meetings",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "6393b51019e7630fd5070c3d",
+   "name": "Training",
+   "client": "Internal",
+   "billable": false,
+   "tasks": [
+    {
+     "id": "669ea77c3b572d3bc43d1ed1",
+     "name": "Notion - Sites / Project Planning / Tasks",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "63c1cfc682fb025c41238d6b",
+   "name": "Vacation",
+   "client": "Internal",
+   "billable": false,
+   "tasks": []
+  },
+  {
+   "id": "68f69de72a70af1ebeecfa2f",
+   "name": "Data Workstream",
+   "client": "KPMG",
+   "billable": true,
+   "tasks": [
+    {
+     "id": "68f69e5b56d38b07872204d0",
+     "name": "SME",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "68f69e532a70af1ebeed0cf8",
+     "name": "Data Analyst",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "6532fad75d9d2c4d9e22eb14",
+   "name": "Lotus - Custom Reports",
+   "client": "Lotus Capital",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "66e42333bb3a5c1f9980c16e",
+   "name": "Lotus DataFreedom",
+   "client": "Lotus Capital",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "6393b5220e063d4b89822d61",
+   "name": "Lotus Full Service",
+   "client": "Lotus Capital",
+   "billable": false,
+   "tasks": [
+    {
+     "id": "63e586f1602f263c2510dd5b",
+     "name": "AMR",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "6729187fb3c33e77582bcf7f",
+   "name": "Lotus Support",
+   "client": "Lotus Capital",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "6a0fbfd9558a4121d06dc10d",
+   "name": "YSR data report for PowerBI",
+   "client": "Macerich Management Company",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "6a4d1433ed6dd86fd4747d17",
+   "name": "OMP Yardi Data Conversion",
+   "client": "OMP (Overton Moore Properties)",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "68c486161b754803f221361c",
+   "name": "Yardi Implementation Services",
+   "client": "OMP (Overton Moore Properties)",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "681be4ba507bc643862e269e",
+   "name": "Investment Accounting Implementation",
+   "client": "PCI",
+   "billable": true,
+   "tasks": [
+    {
+     "id": "68349d57029bbd7543894e80",
+     "name": "Subject Matter Expert - 2",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "68349d4a3cf11d012e400156",
+     "name": "Subject Matter Expert - 1",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "673f9e4a2dc1d850772d6d71",
+   "name": "Yardi Implementation",
+   "client": "PCI",
+   "billable": true,
+   "tasks": [
+    {
+     "id": "68349d374935fe00558184a9",
+     "name": "Engagement Lead",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "68349c75570da340d2945a14",
+     "name": "Business Analyst",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "68349c6b570da340d294595a",
+     "name": "Subject Matter Expert",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "68349c65570da340d29458f0",
+     "name": "Project Manager",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "6855d7d780e0ff0593f543f0",
+   "name": "Peterson Advisors Corp - IM - Custom Report",
+   "client": "Peterson",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "6393b3900e063d4b898219a1",
+   "name": "Sarmaya",
+   "client": "Sarmaya",
+   "billable": true,
+   "tasks": [
+    {
+     "id": "63eba4e8e9de2126a70e2ad8",
+     "name": "Yardi Case Testing",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "68b086f72c914079b6e93939",
+   "name": "Townline Support",
+   "client": "Townline",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "679931c3cb72e801fe84d800",
+   "name": "External Project Summary Report",
+   "client": "UBC Properties Trust",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "6776e9273fb6a444eee2d02b",
+   "name": "UBCPT Support",
+   "client": "UBC Properties Trust",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "65e8c3819de373468781a680",
+   "name": "Support",
+   "client": "Value Industries",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "6a50c46a046abe5dba6b06e5",
+   "name": "Venterra PH1 and PH2 Yardi Investment Suite Implementation",
+   "client": "Venterra Realty",
+   "billable": true,
+   "tasks": [
+    {
+     "id": "6a50c7365b7efb2e30ab930e",
+     "name": "7. Hypercare Support",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "6a50c6d85b7efb2e30ab8559",
+     "name": "6. Custom Reports",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "6a50c6ad5b7efb2e30ab7eb5",
+     "name": "3. IM",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "6a50c64a54d08757bfd889c0",
+     "name": "5. Integrations",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "6a50c5f0564e2cfb6b10da7b",
+     "name": "4. Data Conversion",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "6a50c5a7378f788fe94e5e9d",
+     "name": "2. IA",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "6a50c546de10bd6a51b685e1",
+     "name": "1. Project Management & Governance",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "6a50c4bc378f788fe94e38fb",
+     "name": "0. Preliminary (PH0)",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "68262247f01c6c02e4a5b167",
+   "name": "Support",
+   "client": "Warrington",
+   "billable": true,
+   "tasks": [
+    {
+     "id": "682623cca9a5d61a4c7227a4",
+     "name": "Report Writer/Data Scientist",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "682623b8a9a5d61a4c72259e",
+     "name": "Senior Consultant",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "682623a5a4e2fd3c3448557d",
+     "name": "Principal",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "68262399d09650306649dda0",
+     "name": "Remote",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "6826237ba4e2fd3c344851b0",
+     "name": "On-Site",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "68262334b417733736641f84",
+     "name": "Support Hours",
+     "status": "ACTIVE"
+    }
+   ]
+  },
+  {
+   "id": "6a556c66f6924500c87d6791",
+   "name": "UBS report",
+   "client": "Warrington",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "68e4363c42bbf21caa8b38f1",
+   "name": "WPM Custom Report - AR",
+   "client": "Warrington",
+   "billable": true,
+   "tasks": []
+  },
+  {
+   "id": "6704b0dae32d2116938e1e5c",
+   "name": "Yardi Implementation",
+   "client": "Westbank",
+   "billable": true,
+   "tasks": [
+    {
+     "id": "670550f30cf6ed6e2b280b33",
+     "name": "Business Analyst",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "670550eed2f2b20f7468f593",
+     "name": "SME",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "670550eb94a9456a7d7afc2b",
+     "name": "Project Manager",
+     "status": "ACTIVE"
+    },
+    {
+     "id": "670550e4d2f2b20f7468f43a",
+     "name": "Engagement Lead",
+     "status": "ACTIVE"
+    }
+   ]
+  }
+ ],
+ "tags": [
+  {
+   "id": "65c18836c642257db266ce07",
+   "name": "AP Report"
+  },
+  {
+   "id": "646e50d7d82e4872d3f0c24b",
+   "name": "Campus Living - Quad"
+  },
+  {
+   "id": "646e3853d82e4872d3eee5c1",
+   "name": "Clifton Blake"
+  },
+  {
+   "id": "646f7ef5d82e4872d3fb28a5",
+   "name": "Configuration"
+  },
+  {
+   "id": "65c2dbffc642257db292284a",
+   "name": "Custom Report"
+  },
+  {
+   "id": "646f7eebd82e4872d3fb27cd",
+   "name": "Design"
+  },
+  {
+   "id": "646e384dcb8818186b5e16c0",
+   "name": "DPM"
+  },
+  {
+   "id": "646e3858d82e4872d3eee62f",
+   "name": "Forum Corp"
+  },
+  {
+   "id": "646e3862cb8818186b5e182f",
+   "name": "Forum Development"
+  },
+  {
+   "id": "646e389fcb8818186b5e1cc4",
+   "name": "Forum General"
+  },
+  {
+   "id": "646e385d34b18a41d1df9e6b",
+   "name": "Forum REIIF"
+  },
+  {
+   "id": "6487672a2a833a0036edb953",
+   "name": "Implementation"
+  },
+  {
+   "id": "646e384ad82e4872d3eee51b",
+   "name": "McCor"
+  },
+  {
+   "id": "648767598faddf3d234e41cc",
+   "name": "Meetings"
+  },
+  {
+   "id": "65c1883a77682a2076bd6827",
+   "name": "Mega Report"
+  },
+  {
+   "id": "6393cd1f0e063d4b89830cc4",
+   "name": "Month End"
+  },
+  {
+   "id": "648767a28faddf3d234e4774",
+   "name": "New Business"
+  },
+  {
+   "id": "65c189cd77682a2076bd7db0",
+   "name": "Personal"
+  },
+  {
+   "id": "65c188b9c642257db266d4c6",
+   "name": "Project Management"
+  },
+  {
+   "id": "646f7ee7d82e4872d3fb276d",
+   "name": "Project Planning"
+  },
+  {
+   "id": "66209b84c2a4fb3be9136604",
+   "name": "Support"
+  },
+  {
+   "id": "65c188cb6df1476e17cee8cf",
+   "name": "Testing"
+  },
+  {
+   "id": "65f39601a1dc8b22dacb235a",
+   "name": "Training"
+  },
+  {
+   "id": "66fda242bc82867f47ef4494",
+   "name": "Travel"
+  },
+  {
+   "id": "67d1bc116f1153139726d7d6",
+   "name": "Tribe"
+  },
+  {
+   "id": "65c188c26df1476e17cee841",
+   "name": "User Manuals"
+  }
+ ]
+}
