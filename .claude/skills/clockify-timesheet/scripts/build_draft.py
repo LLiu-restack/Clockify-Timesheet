@@ -8,6 +8,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 TZ = ZoneInfo("America/Los_Angeles")
+DAY_START = "09:00"  # posted entries are chained sequentially from here; real clock times only matter for ordering
 
 
 def round_up(minutes):
@@ -124,8 +125,16 @@ def main(start, end, rpie_p, outlook_p, mapping_p, keywords_p, out_prefix, exist
     for e in entries:
         e["billable"] = "" if e["project"] not in billable else ("yes" if billable[e["project"]] else "no")
     entries.sort(key=lambda e: (e["date"], e["start"]))
+    # start times are synthetic: chain entries per day from DAY_START so nothing overlaps
+    from datetime import timedelta
+    clock = {}
+    for e in entries:
+        t = clock.get(e["date"], datetime.strptime(e["date"] + " " + DAY_START, "%Y-%m-%d %H:%M"))
+        e["first_start"] = e["start"]
+        e["start"] = t.strftime("%H:%M")
+        clock[e["date"]] = t + timedelta(minutes=e["duration_min"])
     cols = ["date", "project", "task", "tag", "description", "duration_min", "billable", "source",
-            "confidence", "flags", "start", "raw_min", "key"]
+            "confidence", "flags", "start", "first_start", "raw_min", "key"]
     with open(out_prefix + ".csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
         w.writeheader()

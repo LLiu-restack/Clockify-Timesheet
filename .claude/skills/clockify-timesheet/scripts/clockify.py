@@ -4,7 +4,7 @@ Commands:
   probe                       workspaces, clients, projects, tasks  -> prints names, writes clockify-catalog.json
   existing START END out.json time entries already in Clockify for the range (for EXISTING flags)
   post drafts/<period>.csv [--dry-run]   create entries from an approved draft; logs IDs to runs/<period>.json
-  undo runs/<period>.json     delete the entries listed in a run log (asks for confirmation)
+  undo runs/<period>.json [--yes]  delete the entries listed in a run log (asks for confirmation unless --yes)
 """
 import csv, json, os, sys, time
 from datetime import datetime, timedelta
@@ -164,13 +164,13 @@ def post(draft, dry_run=False):
         print(f"{created} entries created, {len(done)} total in {log_p}")
 
 
-def undo(log_p):
+def undo(log_p, yes=False):
     c = Clockify()
     done = json.load(open(log_p, encoding="utf-8"))
     print(f"About to DELETE {len(done)} entries from {log_p}:")
     for d in done:
         print("  ", d["label"])
-    if input("type DELETE to confirm: ").strip() != "DELETE":
+    if not yes and input("type DELETE to confirm: ").strip() != "DELETE":
         sys.exit("aborted")
     remaining = []
     for d in done:
@@ -192,6 +192,6 @@ if __name__ == "__main__":
     elif cmd == "post":
         post(args[0], dry_run="--dry-run" in args)
     elif cmd == "undo":
-        undo(args[0])
+        undo(args[0], yes="--yes" in args)
     else:
         sys.exit(__doc__)
