@@ -2,6 +2,41 @@
  "_doc": "HINTS, not rules; agent re-judges each run and appends what it learns. RoundPie task -> Clockify. Tested in order on the task title; first match wins. 'list' matches the Todoist list name as fallback. project/task must be exact Clockify names from clockify-catalog.json. 'tag' = Clockify tag (mandatory on every entry; workspace forces tags).",
  "rules": [
   {
+   "match": "ME package Automation",
+   "project": "Lotus Full Service",
+   "task": "",
+   "confidence": "medium",
+   "note": "agent Nov 2026: title says Lotus; past entries split across Lotus Full Service / Sarmaya / Georgetown",
+   "tag": "Custom Report",
+   "description": "ME package automation"
+  },
+  {
+   "match": "^Oracle TB",
+   "project": "Venterra PH1 and PH2 Yardi Investment Suite Implementation",
+   "task": "4. Data Conversion",
+   "confidence": "medium",
+   "note": "agent Nov 2026: Todoist list Venterra",
+   "tag": "Configuration",
+   "description": "Oracle TB data conversion"
+  },
+  {
+   "match": "^Venterra - Data conversion",
+   "project": "Venterra PH1 and PH2 Yardi Investment Suite Implementation",
+   "task": "4. Data Conversion",
+   "confidence": "high",
+   "tag": "Configuration",
+   "description": "Data conversion"
+  },
+  {
+   "match": "^Warrington\\s*-\\s*UBS",
+   "project": "UBS report",
+   "task": "",
+   "confidence": "high",
+   "note": "Aug-Sep entries logged under project 'UBS report'",
+   "tag": "Custom Report",
+   "description": "UBS report"
+  },
+  {
    "match": "^GT - ",
    "project": "Georgetown - Full service",
    "task": "",

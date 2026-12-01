@@ -2,6 +2,84 @@
  "_doc": "HINTS, not rules. Outlook meeting subject -> Clockify project, as decided in past runs. The agent re-judges every run against clockify-catalog.json and recent Clockify entries; it may override these and should append what it learns. Regex, case-insensitive, first match wins; blank project = agent must decide and flag. 'ignore': true = never log this meeting. 'tag' = Clockify tag (mandatory; meetings default to 'Meetings').",
  "rules": [
   {
+   "match": "^Lotus Data Discussion$",
+   "project": "",
+   "task": "",
+   "tag": "",
+   "confidence": "high",
+   "ignore": true,
+   "note": "user Dec 2026: drop this meeting"
+  },
+  {
+   "match": "Investment Management Training",
+   "project": "Training",
+   "task": "",
+   "tag": "Training",
+   "confidence": "high",
+   "description": "Investment management training with Harish",
+   "note": "user Dec 2026"
+  },
+  {
+   "match": "Yardi Construction Implementation|Construction Manager",
+   "project": "Yardi Implementation Services",
+   "task": "",
+   "confidence": "low",
+   "note": "agent Nov 2026 guess: OMP construction module (project 100135386), not the data conversion project; unconfirmed",
+   "tag": "Meetings"
+  },
+  {
+   "match": "^Beedie data discussion$",
+   "project": "",
+   "task": "",
+   "tag": "",
+   "confidence": "high",
+   "ignore": true,
+   "note": "user Dec 2026: drop this meeting"
+  },
+  {
+   "match": "Global Team meeting",
+   "project": "Team Meetings",
+   "task": "",
+   "confidence": "medium",
+   "tag": "Meetings",
+   "description": "Global team meeting"
+  },
+  {
+   "match": "Investor Onboarding",
+   "project": "Lotus Full Service",
+   "task": "",
+   "confidence": "high",
+   "note": "user Nov 2026: Investor Onboarding is Lotus Full Service",
+   "tag": "Meetings",
+   "description": "Investor onboarding"
+  },
+  {
+   "match": "Lotus AMR",
+   "project": "Lotus Full Service",
+   "task": "AMR",
+   "confidence": "medium",
+   "note": "agent Nov 2026: AMR task as for Exec Summ",
+   "tag": "Meetings",
+   "description": "AMR report"
+  },
+  {
+   "match": "^GT\\b",
+   "project": "Georgetown - Full service",
+   "task": "",
+   "confidence": "medium",
+   "note": "agent Nov 2026: GT = Georgetown",
+   "tag": "Meetings"
+  },
+  {
+   "match": "Hubspot",
+   "project": "Training",
+   "task": "",
+   "confidence": "high",
+   "note": "user Dec 2026 confirmed",
+   "tag": "Training",
+   "description": "HubSpot walkthrough with Harish"
+  },
+  {
    "match": "Overton Moore|\\bOMP\\b",
    "project": "OMP Yardi Data Conversion",
    "task": "",
@@ -75,6 +153,10 @@
   "Lotus Reporting Meeting": "Reporting meeting",
   "Lotus - Reporting": "Reporting meeting",
   "Lotus - IM KPI not showing for Avraham Holdings Inc.": "IM KPI not showing for Avraham Holdings",
-  "OMP | AP & AR Conversion Questions": "AP & AR conversion questions"
+  "OMP | AP & AR Conversion Questions": "AP & AR conversion questions",
+  "Lotus Report Regroup": "Report regroup",
+  "GT Data Review": "Data review",
+  "Yardi Construction Implementation - Overton Moore Properties (100135386)": "Construction implementation call",
+  "Construction Manager | Cat Code Mapping": "CM category code mapping meeting"
  }
 }
